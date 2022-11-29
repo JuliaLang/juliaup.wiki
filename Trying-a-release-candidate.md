@@ -8,3 +8,7 @@ or to switch an existing installation to the release preview, and update to late
 ```
 juliaup self channel releasepreview
 ```
+You can later at any point switch back to the released version of Juliaup by running
+```
+juliaup self channel release
+```
