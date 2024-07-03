@@ -10,7 +10,7 @@ This document has a collection of tips on how to work on Juliaup itself.
 # To build juliaup locally
 
 1. `cd` to the source and run `cargo build`.
-2. `cd` to `targets/debug` and run `./juliaup` and `./julialauncher` to use the newly built version.
+2. `cd` to `targets/debug` and run `./juliaup` and `./julia` to use the newly built version.
 3. You can run `cargo build --release` to build a release build that you can then find in `targets/release`.
 
 # To run during development
