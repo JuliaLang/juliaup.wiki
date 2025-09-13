@@ -1,5 +1,8 @@
-Note: To make new juliaup releases you must be on the github repo settings whitelist allowing you to push to `main`.
+# Requirements
+ 
+To make new juliaup releases you must be on the github repo settings whitelist allowing you to push to `main`.
 
+# Process
 These are the steps to release a new build:
 
 1. Checkout `main`
